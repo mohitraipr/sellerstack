@@ -7,7 +7,8 @@ import { Layers, Menu, X } from "lucide-react";
 
 const navigation = [
   { name: "Services", href: "/services" },
-  { name: "Products", href: "/products" },
+  { name: "AI Tools", href: "/ai-tools" },
+  { name: "Pricing", href: "/pricing" },
   { name: "About", href: "/about" },
   { name: "Contact", href: "/contact" },
 ];

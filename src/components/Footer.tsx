@@ -4,21 +4,21 @@ import { Separator } from "@/components/ui/separator";
 
 const footerLinks = {
   services: [
-    { name: "Catalog Management", href: "/services#catalog" },
-    { name: "Marketplace Integration", href: "/services#marketplace" },
-    { name: "Order Management", href: "/services#orders" },
-    { name: "Analytics", href: "/services#analytics" },
+    { name: "All Services", href: "/services" },
+    { name: "AI Tools", href: "/ai-tools" },
+    { name: "Catalog Management", href: "/services/catalog" },
+    { name: "Marketplace Integration", href: "/services/marketplace" },
   ],
   products: [
-    { name: "CatalogAI", href: "/products#catalog-ai" },
-    { name: "PriceSync", href: "/products#price-sync" },
-    { name: "ReturnFlow", href: "/products#return-flow" },
-    { name: "ProductionERP", href: "/products#production-erp" },
+    { name: "AI Catalog Generator", href: "/ai-tools#vision-catalog" },
+    { name: "Smart Title Generator", href: "/ai-tools#title-generator" },
+    { name: "Description Generator", href: "/ai-tools#description" },
+    { name: "Pricing Calculator", href: "/pricing" },
   ],
   company: [
     { name: "About", href: "/about" },
+    { name: "Pricing", href: "/pricing" },
     { name: "Contact", href: "/contact" },
-    { name: "Services", href: "/services" },
   ],
 };
 
@@ -43,7 +43,7 @@ export default function Footer() {
             </p>
             <div className="flex gap-4">
               <a
-                href="https://linkedin.com"
+                href="https://in.linkedin.com/in/mohit-rai-376008278"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-muted-foreground hover:text-foreground"
@@ -51,7 +51,7 @@ export default function Footer() {
                 <Linkedin className="h-5 w-5" />
               </a>
               <a
-                href="https://github.com"
+                href="https://github.com/mohitraipr"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-muted-foreground hover:text-foreground"
@@ -101,11 +101,15 @@ export default function Footer() {
             <ul className="space-y-3">
               <li className="flex items-center gap-2 text-sm text-muted-foreground">
                 <Mail className="h-4 w-4" />
-                <span>contact@sellerstack.io</span>
+                <a href="mailto:bhupesh.tiwari6@gmail.com" className="hover:text-foreground">
+                  bhupesh.tiwari6@gmail.com
+                </a>
               </li>
               <li className="flex items-center gap-2 text-sm text-muted-foreground">
                 <Phone className="h-4 w-4" />
-                <span>+91 98765 43210</span>
+                <a href="tel:+918299256586" className="hover:text-foreground">
+                  +91 8299256586
+                </a>
               </li>
               <li className="flex items-start gap-2 text-sm text-muted-foreground">
                 <MapPin className="h-4 w-4 mt-0.5" />
