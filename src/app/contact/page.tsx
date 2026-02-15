@@ -24,14 +24,14 @@ const contactInfo = [
   {
     icon: Mail,
     label: "Email",
-    value: "contact@sellerstack.io",
-    href: "mailto:contact@sellerstack.io",
+    value: "bhupesh.tiwari6@gmail.com",
+    href: "mailto:bhupesh.tiwari6@gmail.com",
   },
   {
     icon: Phone,
     label: "Phone",
-    value: "+91 98765 43210",
-    href: "tel:+919876543210",
+    value: "+91 8299256586",
+    href: "tel:+918299256586",
   },
   {
     icon: MapPin,
@@ -43,13 +43,13 @@ const contactInfo = [
     icon: Linkedin,
     label: "LinkedIn",
     value: "Connect on LinkedIn",
-    href: "https://linkedin.com",
+    href: "https://in.linkedin.com/in/mohit-rai-376008278",
   },
   {
     icon: Github,
     label: "GitHub",
     value: "View Projects",
-    href: "https://github.com",
+    href: "https://github.com/mohitraipr",
   },
 ];
 
